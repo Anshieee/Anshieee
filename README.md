@@ -1,16 +1,14 @@
-## Hi there 👋
+# Ansh Chauhan
 
-<!--
-**Anshieee/Anshieee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm pursuing a B.Tech in Computer Science and Engineering at Gautam Buddha University and a BS in Applied AI and Data Science at IIT Jodhpur.
 
-Here are some ideas to get you started:
+I'm building AI applications and looking for AI engineering internships.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [LEX](https://github.com/Anshieee/lex): a work-in-progress offline AI workbench with local model routing, document retrieval, and approval gates.
+- [Cortex](https://github.com/Anshieee/cortex): my second-brain project, currently with a typed knowledge-graph extraction backend and a desktop client scaffold.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ansh-chauhan-289555278)
