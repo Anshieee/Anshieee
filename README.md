@@ -24,7 +24,7 @@ simulator on your computer. Running it on the watch is the next step.
 </tr>
 <tr>
 <td width="42%">
-<a href="https://github.com/Anshieee/glorp-accessibility-companion"><img src="assets/accessibility-companion.png" width="360" alt="The Glorp landing page asking: is your website accessible?"></a>
+<a href="https://github.com/Anshieee/glorp-accessibility-companion"><img src="https://raw.githubusercontent.com/Anshieee/glorp-accessibility-companion/main/docs/demo.webp" width="360" alt="Glorp scanning a page, showing seven problems, then passing the fixed page"></a>
 </td>
 <td>
 
@@ -32,6 +32,8 @@ simulator on your computer. Running it on the watch is the next step.
 
 Scans a web page for accessibility problems, then checks whether the fix worked, through an HTTP
 API and an MCP server that coding agents can use. TypeScript and Playwright.
+
+[Try it live](https://glorp-accessibility-companion.vercel.app)
 
 </td>
 </tr>
