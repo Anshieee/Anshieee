@@ -1,14 +1,66 @@
 # Ansh Chauhan
 
-I'm pursuing a B.Tech in Computer Science and Engineering at Gautam Buddha University and a BS in Applied AI and Data Science at IIT Jodhpur.
+I'm studying Computer Science and Engineering at Gautam Buddha University, and Applied AI and
+Data Science at IIT Jodhpur. I build AI tools and developer tools, and I'm looking for AI
+engineering internships.
 
-I'm building AI applications and looking for AI engineering internships.
+[LinkedIn](https://www.linkedin.com/in/ansh-chauhan-289555278)
 
 ## Projects
 
-- [LEX](https://github.com/Anshieee/lex): a work-in-progress offline AI workbench with local model routing, document retrieval, and approval gates.
-- [Cortex](https://github.com/Anshieee/cortex): my second-brain project, currently with a typed knowledge-graph extraction backend and a desktop client scaffold.
+<table>
+<tr>
+<td width="42%">
+<a href="https://github.com/Anshieee/magicwatch2-os"><img src="https://raw.githubusercontent.com/Anshieee/magicwatch2-os/main/docs/demo.gif" width="260" alt="The watch interface running: clock, stopwatch, timer and settings"></a>
+</td>
+<td>
 
-## Contact
+### [MagicWatch 2 custom OS](https://github.com/Anshieee/magicwatch2-os)
 
-[LinkedIn](https://www.linkedin.com/in/ansh-chauhan-289555278)
+A new interface for the Honor MagicWatch 2, written in C with LVGL. You can try it in a
+simulator on your computer. Running it on the watch is the next step.
+
+</td>
+</tr>
+<tr>
+<td width="42%">
+<a href="https://github.com/Anshieee/glorp-accessibility-companion"><img src="assets/accessibility-companion.png" width="360" alt="The Glorp landing page asking: is your website accessible?"></a>
+</td>
+<td>
+
+### [Accessibility Companion](https://github.com/Anshieee/glorp-accessibility-companion)
+
+Scans a web page for accessibility problems, then checks whether the fix worked, through an HTTP
+API and an MCP server that coding agents can use. TypeScript and Playwright.
+
+</td>
+</tr>
+</table>
+
+- [gravel](https://github.com/Anshieee/gravel): a Rust rebuild of the T3 Code app for coding
+  agents, without Electron. In progress.
+- [agent-skills](https://github.com/Anshieee/agent-skills): the 17 skills and 18 subagents I use
+  with coding agents.
+- [waywall-config](https://github.com/Anshieee/waywall-config): my setup for Minecraft
+  speedrunning.
+
+## Open source
+
+Some fixes merged into other people's projects:
+
+- [docling](https://github.com/docling-project/docling/pull/4614): read even-page headers and
+  footers from Word files.
+- [sublinkPro](https://github.com/ZeroDeng01/sublinkPro/pull/425): don't recheck nodes when only
+  their metadata changed.
+- [psst](https://github.com/jpochyla/psst/pull/782): make the Debian launcher match the packaged
+  program.
+- [openpilot](https://github.com/commaai/openpilot/pull/39824): fix the safety debug paths in the
+  VS Code setup.
+
+[All my merged pull requests](https://github.com/search?q=author%3AAnshieee+is%3Apr+is%3Amerged+-user%3AAnshieee&type=pullrequests)
+
+## Earlier projects
+
+Archived, but still readable: [LEX](https://github.com/Anshieee/lex) (offline AI document
+workbench), [Cortex](https://github.com/Anshieee/cortex) (second-brain prototype) and
+[IPsec Sentinel](https://github.com/Anshieee/ipsec-sentinel) (VPN traffic analyser).
