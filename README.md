@@ -63,6 +63,5 @@ Some fixes merged into other people's projects:
 
 ## Earlier projects
 
-Archived, but still readable: [LEX](https://github.com/Anshieee/lex) (offline AI document
-workbench), [Cortex](https://github.com/Anshieee/cortex) (second-brain prototype) and
-[IPsec Sentinel](https://github.com/Anshieee/ipsec-sentinel) (VPN traffic analyser).
+Archived, but still readable: [Cortex](https://github.com/Anshieee/cortex) (second-brain
+prototype) and [IPsec Sentinel](https://github.com/Anshieee/ipsec-sentinel) (VPN traffic analyser).
