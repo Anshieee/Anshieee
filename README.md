@@ -70,6 +70,8 @@ API and an MCP server that coding agents can use. TypeScript and Playwright.
 </tr>
 </table>
 
+- [IPsec Sentinel](https://github.com/Anshieee/ipsec-sentinel): reads a packet capture of an IPsec
+  VPN, identifies its settings and traffic type, and scores its security.
 - [gravel](https://github.com/Anshieee/gravel): a Rust rebuild of the T3 Code app for coding
   agents, without Electron. In progress.
 - [agent-skills](https://github.com/Anshieee/agent-skills): the 17 skills and 18 subagents I use
@@ -95,4 +97,4 @@ Some fixes merged into other people's projects:
 ## Earlier projects
 
 Archived, but still readable: [Cortex](https://github.com/Anshieee/cortex) (second-brain
-prototype) and [IPsec Sentinel](https://github.com/Anshieee/ipsec-sentinel) (VPN traffic analyser).
+prototype).
