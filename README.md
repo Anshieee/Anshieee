@@ -4,11 +4,42 @@ I'm studying Computer Science and Engineering at Gautam Buddha University, and A
 Data Science at IIT Jodhpur. I build AI tools and developer tools, and I'm looking for AI
 engineering internships.
 
-[LinkedIn](https://www.linkedin.com/in/ansh-chauhan-289555278)
+[Portfolio](https://ansh-chauhan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ansh-chauhan-289555278)
 
 ## Projects
 
 <table>
+<tr>
+<td width="42%">
+<a href="https://motif.kl9p0g.workers.dev"><img src="https://raw.githubusercontent.com/Anshieee/websites/main/media/motif.webp" width="360" alt="Motif showing website covers as a wall, an atlas and a ring"></a>
+</td>
+<td>
+
+### [Motif](https://motif.kl9p0g.workers.dev)
+
+A library of websites worth learning from. Browse them as a wall, a ring or an atlas of
+similar and contrasting designs, then collect the ones you like into a design brief. React and
+TypeScript on Cloudflare Workers.
+
+[Source](https://github.com/Anshieee/websites/tree/main/motif)
+
+</td>
+</tr>
+<tr>
+<td width="42%">
+<a href="https://ansh-chauhan.vercel.app"><img src="https://raw.githubusercontent.com/Anshieee/websites/main/media/portfolio.webp" width="360" alt="My portfolio scrolling from a painted coastline to a desk by the sea"></a>
+</td>
+<td>
+
+### [Portfolio](https://ansh-chauhan.vercel.app)
+
+My projects, painted scenes and a desk you can poke around, in one scrolling page. Plain
+HTML, CSS and JavaScript.
+
+[Source](https://github.com/Anshieee/websites/tree/main/ansh-chauhan)
+
+</td>
+</tr>
 <tr>
 <td width="42%">
 <a href="https://github.com/Anshieee/magicwatch2-os"><img src="https://raw.githubusercontent.com/Anshieee/magicwatch2-os/main/docs/demo.gif" width="260" alt="The watch interface running: clock, stopwatch, timer and settings"></a>
